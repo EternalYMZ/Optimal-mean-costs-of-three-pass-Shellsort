@@ -1,3 +1,8 @@
 Shellsort/F09ArcAveraging.lean text eol=lf
 JKSign/*.lean text eol=lf
 audit/divisor-two/shell_constant_integer_certificate.py text eol=lf
+P01Proofs.lean text eol=lf
+P01Proofs/*.lean text eol=lf
+P01Details.lean text eol=lf
+P01Details/*.lean text eol=lf
+audit/p01-paper/** text eol=lf

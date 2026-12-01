@@ -4,13 +4,13 @@
 
 **[English manuscript](Shellsort-P01_en/README.md)** · **[中文文稿](Shellsort-P01_cn/README.md)** · **[Sharp three-pass theorem](Shellsort/F09Verified.lean)**
 
-The signed deficit is strictly positive for every input size and every coprime second gap $g\ge2$ when the first gap is at least $2^{21}$. A discrete Fourier profile gives its leading term throughout the gap range. The deep-chain coefficient is between $0.002804727333$ and $0.002821272543$. The finite variance and physical arc-integral identities have Lean proofs. The asymptotic bounds and the effective threshold have analytical proofs. [Theorem scopes, certified arithmetic and kernel replay](audit/signed-deficit/README.md)
+The signed deficit is strictly positive for every positive input size and every coprime second gap $g\ge2$ when the first gap is at least $2^{21}$. A discrete Fourier profile gives its leading term throughout the gap range. The deep-chain coefficient is between $0.002804727333$ and $0.002821272543$. The finite variance and physical arc-integral identities have Lean proofs. The asymptotic bounds and the effective threshold have analytical proofs. [Theorem scopes, certified arithmetic and kernel replay](audit/signed-deficit/README.md)
 
-The analytical proof of Janson and Knuth's first uniform-error conjecture now belongs to the three-pass results. Lean checks the executed final-pass identity, the reference binomial sum, the finite Bernoulli coupling and the final inequality given its integrated arc premise. On the critical scales the signed deficit attains the conjectured error order. Applying the three-pass law on two residue classes gives an explicit four-pass family with coefficient below $0.59880$. [Theorem scopes, exact examples and kernel replay](audit/inversion-error/README.md)
+The P01 Lean library proves Janson and Knuth's first conjecture from the actual final insertion pass for every array length and every ordered pair of positive coprime gaps. On compact coprime critical windows it also proves the sign and leading size of the discrepancy. For second gap 2, every positive input length and every odd first gap $h\ge3$ satisfy the sign bound, with equality exactly at $(n,h)=(2,3)$. [Theorem index, build and kernel replay](audit/p01-paper/README.md) The additional formal estimates include noncritical second-pass rounding and both endpoints of every printed quadrature interval. [Two-sided table](P01Details/PaperTableIntervals.lean)
 
-For uniform random input, separately minimizing either counter over all three-pass tables or over noncoprime tables gives an additive remainder of $O(n^{5/4})$ about its limiting leading term. Averaging over the actual pivot widths and thresholds gives a normalized error $O_{D,d}(n^{-1/4})$ on each positive compact window at fixed divisor. The full rate has an analytical proof. [Derivation, kernel and finite checks](audit/critical-window/README.md)
+For uniform random input, the unrestricted and noncoprime optima have additive remainders of $O(n^{5/4})$ about their respective leading terms, for shifts and comparisons minimized separately. The finite proof controls all three actual passes uniformly on each compact positive window at a fixed divisor. [Critical law](P01Proofs/CompactCost.lean) · [Both finite optima](P01Proofs/VerifiedMinimum.lean)
 
-Under a noncoprimality constraint, every sufficiently large exact minimizer of either executed counter has divisor two. Lean separates a divisor-two trial below 0.6431 from every divisor at least three, whose limiting coefficient is at least 0.646. The [scale formula](Shellsort/F09ScalePenalty.lean) gives the exact penalty for mistuning the two gaps at fixed shape. Build both results with `lake build Shellsort`. [Divisor-two proof](Shellsort/F09DivisorTwo.lean) · [Sharper rational trial below 0.63837](audit/divisor-two/check_divisor_two.py) · [Scale-penalty kernel replay](audit/divisor-two/scale_penalty_kernel.json)
+Under a noncoprimality constraint, all sufficiently large exact minimizers have divisor two and $0.61546\le\kappa_2<0.63837$. In the four-pass family $(dH,dG,d,1)$ with $d\ge2$, the minimum at fixed $d$ is $f(d)n^{3/2}+O_d(n^{5/4})$. Every sufficiently large free-divisor optimum uses $d=2$, with $0.5867418<f(2)<0.5867796$. [Divisor-two enclosure](P01Proofs/DivisorTwoTrial.lean) · [Fixed-divisor remainder](P01Proofs/FourthMinimum.lean) · [Four-pass families](P01Proofs/PaperFamily.lean)
 
 On uniform random permutations, ordinary three-pass Shellsort with the best predetermined gaps uses $(\kappa+o(1))n^{3/2}$ successful shifts or key comparisons in expectation, with each mean minimized separately. Lean proves $0.60822153\le\kappa<0.60827485406$ and characterizes every gap family attaining this coefficient.
 
@@ -21,14 +21,14 @@ Fix $n$ distinct keys, take their initial order uniformly at random, and choose 
 For every integer $n\ge16$, the two minima, taken separately over all admissible three-pass gap sequences, satisfy
 
 $$
-\frac{n\sqrt n}{65536}\le \min_{n>h>g\ge2}\mathbb E[M]\le 2n\sqrt n,
+\frac{n\sqrt n}{64}\le \min_{n>h>g\ge2}\mathbb E[M]\le 2n\sqrt n,
 \qquad
-\frac{n\sqrt n}{65536}\le \min_{n>h>g\ge2}\mathbb E[C]\le \tfrac52 n\sqrt n.
+\frac{n\sqrt n}{64}\le \min_{n>h>g\ge2}\mathbb E[C]\le \tfrac52 n\sqrt n.
 $$
 
-Every admissible gap sequence satisfies both lower bounds, including sequences whose first two gaps are not coprime. With $q=\lfloor n^{1/4}\rfloor$, the single sequence $(q^2+1,q,1)$ gives both upper bounds.
+Every admissible gap sequence satisfies both lower bounds, including sequences whose first two gaps are not coprime. With $q=\lfloor n^{1/4}\rfloor$, the single sequence $(q^2+1,q,1)$ gives both upper bounds. [Sharp finite lower bound](P01Proofs/FiniteOptimum.lean)
 
-The revised upper bounds charge the second pass using the footrule before and after it. The formalization also proves that the two optimal means differ by at most $3n$. If a legal table has mean shifts at most $Kn\sqrt n$, every common divisor $d\ge2$ of its first two gaps satisfies $\sqrt d\le2048K$. The sharper all-table lower coefficient $1/64$ is proved in the manuscript. [Finite formal bounds](Shellsort/ThreePassRefinedUpper.lean)
+The revised upper bounds charge the second pass using the footrule before and after it. The formalization also proves that the two optimal means differ by at most $3n$. If a legal table has mean shifts at most $Kn\sqrt n$, every common divisor $d\ge2$ of its first two gaps satisfies $\sqrt d\le2048K$. [Finite formal bounds](Shellsort/ThreePassRefinedUpper.lean)
 
 A legal deterministic family has mean shifts of order at most $n^{3/2}$ exactly when $h=\Theta(\sqrt n)$, $g=\Theta(n^{1/4})$ and $\gcd(h,g)=O(1)$. The same equivalence holds for key comparisons. Restricting to a largest residue class proves necessity. For sufficiency, a finite displacement bound accounts separately for the order of the sorted classes and the work inside each class. [All-gap order criterion](Shellsort/F09OrderFinite.lean)
 
@@ -45,7 +45,7 @@ python audit/f09_quadrature.py --output .lake/f09-integers
 python audit/f09_quadrature.py --sine-table Shellsort/F09CertificateSinTableData.lean --compare .lake/f09-integers --output .lake/f09-lookup
 ~~~
 
-The complete kernel export covers ten roots, including both cost limits, both family criteria and the numerical separation. Lean 4.36.0's default kernel successfully replayed this export from an empty environment (76,672 declarations). [Full kernel result](audit/f09-full-kernel.json) To check it from an empty environment, run `node audit/replay-f09.mjs Shellsort.F09Verified`. The script checks the SHA-256, theorem names and permitted axioms before replay. The full export is approximately 519 MB. [Proof roots and exact fingerprint](audit/f09-replays.json)
+The earlier global-optimum kernel export covers ten roots, including both cost limits, both family criteria and the numerical separation. Lean 4.36.0's default kernel successfully replayed this export from an empty environment (76,672 declarations). [Full kernel result](audit/f09-full-kernel.json) To check it from an empty environment, run `node audit/replay-f09.mjs Shellsort.F09Verified`. The script checks the SHA-256, theorem names and permitted axioms before replay. The full export is approximately 519 MB. [Proof roots and exact fingerprint](audit/f09-replays.json)
 
 For each counter separately, every noncoprime legal table eventually exceeds its finite-size optimum by strictly more than $0.00718514594\,n\sqrt n$. This follows uniformly from the lower limit $0.61546$ for noncoprime tables and the strict upper bound for $\kappa$. Consequently **every** exact minimizer, including tied minimizers, is coprime at all sufficiently large sizes. The size threshold is existential. [Three unconditional corollaries](Shellsort/F09NoncoprimeCost.lean)
 

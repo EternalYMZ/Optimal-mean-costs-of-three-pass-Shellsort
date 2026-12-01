@@ -18,3 +18,9 @@ lean_lib ReviewJK where
 lean_lib JKSign where
   roots := #[`JKSign.Review]
   globs := #[.submodules `JKSign]
+
+@[default_target]
+lean_lib P01Proofs
+
+@[default_target]
+lean_lib P01Details

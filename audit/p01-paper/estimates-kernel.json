@@ -1,0 +1,50 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "roots": [
+    "Shellsort.JK.FirstError.one_sided_additive",
+    "Shellsort.FiniteLower.divisor_budget",
+    "Shellsort.FiniteLower.comparison_divisor_budget",
+    "Shellsort.F09.fixed_shape_scale_penalty_lower",
+    "Shellsort.F09.paper_log_scale_penalty",
+    "Shellsort.F09.LargerDivisor.paper_five_columns",
+    "Shellsort.F09.LargerDivisor.strict_floor",
+    "Shellsort.F09.LargerDivisor.explicit_witness",
+    "Shellsort.F09.H_witness_upper",
+    "Shellsort.F09.K_witness_upper",
+    "Shellsort.F09Second.integrated_positive_reflection",
+    "Shellsort.F09Second.paper_second_positive_integral",
+    "Shellsort.F09Second.paper_second_rounding",
+    "Shellsort.F09Second.paper_second_noncritical"
+  ],
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "source_hash_normalization": "UTF-8 source bytes with LF line endings",
+  "lake_manifest_sha256": "afac3d3eb3ade09611961c7bf970071c31d8529ac7fb43b07c345a431bfc76f4",
+  "review_sha256": "c37fc87665a5998ac9415923fdf95bf9160b82837c7c856389dd82cf5aafcc0c",
+  "sources_sha256": {
+    "P01Details/BernoulliDrift.lean": "d083961f19203deb3ae6614bfbc7cea5cc9c63bd7245ddf41a399a4f692e1fa8",
+    "P01Details/LargerDivisorStrict.lean": "024a99bce39f20ebb56f9cfeefb472f1f6329d6f01b0cf0b8dc7d15583a1b289",
+    "P01Details/OneSided.lean": "43976097b1e341b6673d5d48898e0b845cca5f97ff5f912d50e329a5cae6378a",
+    "P01Details/PaperDivisorBudget.lean": "9d3e583f3148ab6e3ffe2f0999b719a27d3d68dc5f42959a41843d0266c207ac",
+    "P01Details/PaperEstimates.lean": "f34b9d6c8ee4aaacabb4cd3314cb1ea87f512de775c642fe994bf733e0fa1e35",
+    "P01Details/PaperScaleLog.lean": "c82669fad9c85845825f20b07ff4038f2e4305f8872d679a25361696d55baa69",
+    "P01Details/SecondNoncritical.lean": "380a45c8499aa258027f0dbaf14e3c1268aef8f59965163c2954f8b6e6eb5ed7",
+    "P01Details/SecondPaperFinite.lean": "6d25537669cc97d4b2e02750908bad84d21e38111cfd77d2c7d4e10e3261ef30",
+    "P01Details/SecondReflection.lean": "82224d6994be8611f8fa0053ef6d3938e545850ca1064325df997ee25a3cd2bf",
+    "P01Details/SecondRounding.lean": "b8aaf6b6e78091b0a8f7dd230dd84ce0d65c048c7c8a50a7d13d4166af3e7b96",
+    "P01Details/SecondRoundingLimit.lean": "b5c860aab5691eae1f7530d84377be68ef397a888c55cb7fc81a9e83c99f5274",
+    "P01Details/SecondRoundingPhysical.lean": "a721f87ef237f8f29b51914928f5fb599a82fa0c91dfd93ec1347488cbe95596",
+    "P01Details/SharpDrift.lean": "78c29c8b6d89476be7b6ba2e58f02fb013b932b0c8408cf3f3cb90a585cd559c"
+  },
+  "checks": [
+    "Lake build",
+    "transitive axiom audit",
+    "Lean kernel from empty environment"
+  ],
+  "export_bytes": 460347581,
+  "export_sha256": "0beb6a048739c23213fb8cc7783f6edb25c0dfa7084da0cd6bdd401eb85df77c",
+  "exported_theorem_declarations": 55701
+}

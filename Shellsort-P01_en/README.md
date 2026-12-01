@@ -1,5 +1,7 @@
 # Optimal Mean Costs of Three-Pass Shellsort
 
+The current P01 authors’ manuscript proves the sharp $1/64$ finite lower bound and the $O(n^{5/4})$ remainder for each optimized mean. The following chapters preserve the earlier exposition. [Lean proofs for the current paper](../audit/p01-paper/README.md)
+
 **Abstract.** We study three-pass Shellsort on uniform random permutations, with the gap sequence fixed before the input is read. For each of two cost measures—the number of successful right shifts and the number of actual key comparisons—we prove that the optimal mean cost is $\Theta(n^{3/2})$ and give explicit nonasymptotic bounds. The upper bounds are obtained using the family $(q^2+1,q,1)$, $q=\lfloor n^{1/4}\rfloor$, while the lower bounds hold for every admissible three-pass gap sequence. The proof uses the local net displacement $F_k$ to connect sorting costs with global displacement, combining a two-pass displacement upper bound for coprime gaps with two fluctuation lower bounds.
 
 **Keywords.** Shellsort; average-case complexity; three-pass sorting; displacement estimates.

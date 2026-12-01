@@ -1,5 +1,7 @@
 # Appendix A. Correspondence and Differences between the Analytic Proof and the Lean Formalization
 
+The current P01 authors’ manuscript proves the sharp $1/64$ finite lower bound and the $O(n^{5/4})$ remainder for each optimized mean. The following chapters preserve the earlier exposition. [Lean proofs for the current paper](../audit/p01-paper/README.md)
+
 This appendix describes the correspondence and differences between the main text and the Lean formalization in their definitions, the strength of their estimates, and their proof methods.
 
 The corresponding version is [fixed commit d2e146f81dc50e87b062088ebf3d514c4ece7040 of the Optimal-mean-costs-of-three-pass-Shellsort repository][repo]. We use the notation of the main text: $F$ denotes global displacement, $F_k$ the within-chain net displacement in one pass with gap $k$, $I_k$ the within-chain inversion count, and $M_k$, $C_k$ the numbers of successful right shifts and key comparisons in that pass; in the discussion of a three-pass gap sequence, $M_2$, $M_3$ denote the numbers of successful right shifts in the second and third passes, respectively.
