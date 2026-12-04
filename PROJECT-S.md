@@ -1,13 +1,13 @@
 # Project S paper and repository directory
 
-Miaozhen Yu (俞缪臻). The [Project S research index](https://github.com/EternalYMZ/Project-S) hosts the current release inventory. The links below describe the scope of the formal work for each paper. Manuscripts are reserved for author review.
+Miaozhen Yu (俞缪臻). The [Project S research index](https://github.com/EternalYMZ/Project-S) hosts the current release inventory. The links below describe the scope of the formal work for each paper. The research index also links reproducible code, certificate releases and the engineering playground.
 
 | Paper | Repository | Formal coverage |
 |---|---|---|
 | P00 | [Chain-displacement-in-Shellsort](https://github.com/EternalYMZ/Chain-displacement-in-Shellsort) | Single-pass chain displacement and execution identities. |
-| P01 | [Optimal-mean-costs-of-three-pass-Shellsort](https://github.com/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort) | Uniform three-pass lower bounds, separate optimal means and the real final-pass error. The finite coupling and conditional transfer are machine-checked. |
-| P02 | [Three-pass-Shellsort-inversion-error](https://github.com/EternalYMZ/Three-pass-Shellsort-inversion-error) | Deterministic final-pass arc identities for coprime gaps, exact threshold analysis and rank-bucket estimates. The error proof now belongs to the P01 main results. |
-| P03 | [Four-pass-Shellsort-bounds](https://github.com/EternalYMZ/Four-pass-Shellsort-bounds) | Exact fiber packing for long and short chains, cyclic support and conditional variance. The unrestricted four-pass lower bound remains a candidate. |
+| P01 | [Optimal-mean-costs-of-three-pass-Shellsort](https://github.com/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort) | Three-pass optimal means with quantitative remainders, the first Janson–Knuth error theorem, and the optimal four-pass family with a common divisor. |
+| P02 | [Three-pass-Shellsort-inversion-error](https://github.com/EternalYMZ/Three-pass-Shellsort-inversion-error) | Signed Janson–Knuth inequality, the all-parameter computer-assisted argument, Lean results on explicit parameter families, exact threshold analysis and rank-bucket estimates. |
+| P03 | [Four-pass-Shellsort-bounds](https://github.com/EternalYMZ/Four-pass-Shellsort-bounds) | Exact fiber packing for long and short chains, cyclic support and conditional variance. The unrestricted matching exponent remains a candidate. The fixed common-divisor family is optimized in P01. |
 | P04 | [Optimal-mean-comparisons-in-Shellsort](https://github.com/EternalYMZ/Optimal-mean-comparisons-in-Shellsort) | Optimal uniform mean key comparisons for predetermined tables, with rank and physical-key statements. The seven-pass billion-key exclusion has an analytical proof and rational certificate. |
 | P05 | [Four-pass-Shellsort-reachability](https://github.com/EternalYMZ/Four-pass-Shellsort-reachability) | Slot potentials, checkpoint capacity and a finite example. The four-pass separation awaits formalization. |
 | P06 | [Two-stage-partition-sorting](https://github.com/EternalYMZ/Two-stage-partition-sorting) | Threshold contraction for ordered blocks, exact trajectory discrepancy and target footrule identities. The general two-stage cost theorem awaits a formal proof. |
