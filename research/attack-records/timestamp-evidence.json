@@ -1,0 +1,128 @@
+{
+  "record": "P01",
+  "excerpts": [
+    {
+      "file": "2026-11-17-exact-cost-state.md",
+      "date": "2026-11-17",
+      "anchor": "P01:f83ba5cca",
+      "sha256": "f7c38cb82a227b36ea851f8e8a6a248445efeefee735ab657a62034c678406c2",
+      "first_line": 27,
+      "last_line": 142
+    },
+    {
+      "file": "2026-11-18-two-pass-displacement.md",
+      "date": "2026-11-18",
+      "anchor": "P01:f83ba5cca",
+      "sha256": "ef7253a9fc7d8a8a965e499bdfd4c18f0ae557e5d8f78bba414e24967a4a2666",
+      "first_line": 768,
+      "last_line": 1369
+    },
+    {
+      "file": "2026-11-19-machine-closure.md",
+      "date": "2026-11-19",
+      "anchor": "P01:f83ba5cca",
+      "sha256": "125a2074fbe93be899fe725d67c307f4f96b35d22dd2c77f267ca146190152ed",
+      "first_line": 1,
+      "last_line": 31
+    },
+    {
+      "file": "2026-11-19-critical-optimum-assembly.md",
+      "date": "2026-11-19",
+      "anchor": "P01:83f167282",
+      "sha256": "130907d74550fd2ed47f83aff8aa2768025453ddd7a7e5be0b3e7748af02a57e",
+      "first_line": 1,
+      "last_line": 39
+    },
+    {
+      "file": "2026-11-26-unique-shape.md",
+      "date": "2026-11-26",
+      "anchor": "P01:62fb54304",
+      "sha256": "a6adb65a5c4794f230de6ed29d578e10850caffeca8d71c2199c8203059c8fd7",
+      "first_line": 1,
+      "last_line": 61
+    },
+    {
+      "file": "2026-11-30-quantitative-optima.md",
+      "date": "2026-11-30 work series",
+      "anchor": "P01:f03e63288",
+      "sha256": "132ca491dfbbc73457e33f884730f5c8a7805cf014dff16643e22c4a2a18e5c5",
+      "first_line": 1,
+      "last_line": 14
+    },
+    {
+      "file": "2026-11-30-second-pass-rounding.md",
+      "date": "2026-11-30 work series",
+      "anchor": "P01:f03e63288",
+      "sha256": "e7aa59ee6d9e2ea25aa45067858220c5225c71d400e381e5ac7fe7356d1b6808",
+      "first_line": 20,
+      "last_line": 31
+    }
+  ],
+  "public_evidence": {
+    "P01:318307acb": {
+      "kind": "Git commit",
+      "commit": "318307acb46089a3fc74f4528d0a461eb69a1dd5",
+      "url": "https://github.com/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/commit/318307acb46089a3fc74f4528d0a461eb69a1dd5",
+      "git_commit_utc": "2026-11-18T19:44:13Z",
+      "push": {
+        "event_id": "27651632805",
+        "server_utc": "2026-11-18T19:44:18Z",
+        "head": "318307acb46089a3fc74f4528d0a461eb69a1dd5",
+        "event_feed": "https://api.github.com/repos/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/events?per_page=100"
+      },
+      "signature_verified_utc": null
+    },
+    "P01:62fb54304": {
+      "kind": "Git commit",
+      "commit": "62fb543048a26583db1d69810fae3ddc77469298",
+      "url": "https://github.com/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/commit/62fb543048a26583db1d69810fae3ddc77469298",
+      "git_commit_utc": "2026-11-26T06:23:28Z",
+      "push": {
+        "event_id": "28495480812",
+        "server_utc": "2026-11-26T06:23:54Z",
+        "head": "62fb543048a26583db1d69810fae3ddc77469298",
+        "event_feed": "https://api.github.com/repos/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/events?per_page=100"
+      },
+      "signature_verified_utc": null
+    },
+    "P01:83f167282": {
+      "kind": "Git commit",
+      "commit": "83f167282d6ae51278ac97b8224737aad8ada0f9",
+      "url": "https://github.com/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/commit/83f167282d6ae51278ac97b8224737aad8ada0f9",
+      "git_commit_utc": "2026-11-25T14:23:53Z",
+      "push": {
+        "event_id": "28388528600",
+        "server_utc": "2026-11-25T14:23:57Z",
+        "head": "83f167282d6ae51278ac97b8224737aad8ada0f9",
+        "event_feed": "https://api.github.com/repos/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/events?per_page=100"
+      },
+      "signature_verified_utc": null
+    },
+    "P01:f03e63288": {
+      "kind": "Git commit",
+      "commit": "f03e63288fade4470151e883aae44dfd6a7edf57",
+      "url": "https://github.com/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/commit/f03e63288fade4470151e883aae44dfd6a7edf57",
+      "git_commit_utc": "2026-12-01T07:57:51Z",
+      "push": {
+        "event_id": "28879650982",
+        "server_utc": "2026-12-01T07:58:09Z",
+        "head": "f03e63288fade4470151e883aae44dfd6a7edf57",
+        "event_feed": "https://api.github.com/repos/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/events?per_page=100"
+      },
+      "signature_verified_utc": null
+    },
+    "P01:f83ba5cca": {
+      "kind": "Git commit",
+      "commit": "f83ba5cca0512e1406e71107487a9034cdf5bda1",
+      "url": "https://github.com/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/commit/f83ba5cca0512e1406e71107487a9034cdf5bda1",
+      "git_commit_utc": "2026-11-21T11:41:51Z",
+      "push": {
+        "event_id": "27819016068",
+        "server_utc": "2026-11-21T11:41:54Z",
+        "head": "f83ba5cca0512e1406e71107487a9034cdf5bda1",
+        "event_feed": "https://api.github.com/repos/EternalYMZ/Optimal-mean-costs-of-three-pass-Shellsort/events?per_page=100"
+      },
+      "signature_verified_utc": null
+    }
+  }
+}
